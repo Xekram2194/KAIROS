@@ -1,0 +1,16 @@
+2026-03-18 12:12:24,605 | INFO | Iniciando limpieza de archivos Kairos
+2026-03-18 12:12:24,644 | INFO | Leído 2 Productos.csv con codificación cp1252
+2026-03-18 12:12:24,658 | INFO | Leído 1 AccionesTerapeuticas.csv con codificación cp1252
+2026-03-18 12:12:24,689 | INFO | Leído 2 Productos.csv con codificación cp1252
+2026-03-18 12:12:24,859 | INFO | Procesado 2 Productos.csv
+2026-03-18 12:12:24,869 | INFO | Leído 3 Laboratorios.csv con codificación cp1252
+2026-03-18 12:12:24,926 | INFO | Procesado 3 Laboratorios.csv
+2026-03-18 12:12:24,935 | INFO | Leído 4 Lineas.csv con codificación cp1252
+2026-03-18 12:12:24,941 | INFO | Procesado 4 Lineas.csv
+2026-03-18 12:12:24,979 | INFO | Leído 5 Presentaciones.csv con codificación cp1252
+2026-03-18 12:12:25,322 | INFO | Procesado 5 Presentaciones.csv
+2026-03-18 12:12:25,384 | INFO | Leído 6 Precios.csv con codificación utf-8-sig
+2026-03-18 12:12:25,749 | INFO | Procesado 6 Precios.csv
+2026-03-18 12:12:25,776 | INFO | Leído 7 AccionesTerapeuticasProductos.csv con codificación utf-8-sig
+2026-03-18 12:12:25,908 | INFO | Procesado 7 AccionesTerapeuticasProductos.csv | eliminados=0
+2026-03-18 12:12:25,914 | INFO | Limpieza finalizada

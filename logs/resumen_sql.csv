@@ -1,0 +1,8 @@
+﻿archivo_csv,archivo_sql,tabla_destino,registros,bloques,campos_null,codificacion_lectura
+1 AccionesTerapeuticas.csv,1_acciones_terap.sql,sch_clinica.tbl_kairo_accion_terapeutica,1819,2,0,utf-8-sig
+2 Productos.csv,2_productos.sql,sch_clinica.tbl_kairo_producto,9656,10,46598,utf-8-sig
+3 Laboratorios.csv,3_laboratorios.sql,sch_clinica.tbl_kairo_laboratorio,380,1,2250,utf-8-sig
+4 Lineas.csv,4_lineas.sql,sch_clinica.tbl_kairo_lab_linea,152,1,1264,utf-8-sig
+5 Presentaciones.csv,5_presentaciones.sql,sch_clinica.tbl_kairo_pro_presentacion,14748,15,73740,utf-8-sig
+6 Precios.csv,6_precios.sql,sch_clinica.tbl_kairo_precio,14747,15,0,utf-8-sig
+7 AccionesTerapeuticasProductos.csv,7_acciones_tera_prod.sql,sch_clinica.tbl_kairo_accter_pro,11999,12,35996,utf-8-sig

@@ -1,0 +1,52 @@
+RESUMEN DE GENERACIÓN SQL
+===================================
+Total general de registros: 53501
+
+CSV          : 1 AccionesTerapeuticas.csv
+SQL          : 1_acciones_terap.sql
+Tabla        : sch_clinica.tbl_kairo_accion_terapeutica
+Registros    : 1819
+Bloques      : 2
+Campos NULL  : 0
+
+CSV          : 2 Productos.csv
+SQL          : 2_productos.sql
+Tabla        : sch_clinica.tbl_kairo_producto
+Registros    : 9656
+Bloques      : 10
+Campos NULL  : 46598
+
+CSV          : 3 Laboratorios.csv
+SQL          : 3_laboratorios.sql
+Tabla        : sch_clinica.tbl_kairo_laboratorio
+Registros    : 380
+Bloques      : 1
+Campos NULL  : 2250
+
+CSV          : 4 Lineas.csv
+SQL          : 4_lineas.sql
+Tabla        : sch_clinica.tbl_kairo_lab_linea
+Registros    : 152
+Bloques      : 1
+Campos NULL  : 1264
+
+CSV          : 5 Presentaciones.csv
+SQL          : 5_presentaciones.sql
+Tabla        : sch_clinica.tbl_kairo_pro_presentacion
+Registros    : 14748
+Bloques      : 15
+Campos NULL  : 73740
+
+CSV          : 6 Precios.csv
+SQL          : 6_precios.sql
+Tabla        : sch_clinica.tbl_kairo_precio
+Registros    : 14747
+Bloques      : 15
+Campos NULL  : 0
+
+CSV          : 7 AccionesTerapeuticasProductos.csv
+SQL          : 7_acciones_tera_prod.sql
+Tabla        : sch_clinica.tbl_kairo_accter_pro
+Registros    : 11999
+Bloques      : 12
+Campos NULL  : 35996

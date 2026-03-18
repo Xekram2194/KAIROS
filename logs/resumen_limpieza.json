@@ -1,0 +1,51 @@
+[
+  {
+    "archivo": "1 AccionesTerapeuticas.csv",
+    "registros_entrada": 1819,
+    "registros_salida": 1819,
+    "registros_eliminados": 0,
+    "cambios_aplicados": 0
+  },
+  {
+    "archivo": "2 Productos.csv",
+    "registros_entrada": 9656,
+    "registros_salida": 9656,
+    "registros_eliminados": 0,
+    "cambios_aplicados": 102869
+  },
+  {
+    "archivo": "3 Laboratorios.csv",
+    "registros_entrada": 380,
+    "registros_salida": 380,
+    "registros_eliminados": 0,
+    "cambios_aplicados": 2441
+  },
+  {
+    "archivo": "4 Lineas.csv",
+    "registros_entrada": 152,
+    "registros_salida": 152,
+    "registros_eliminados": 0,
+    "cambios_aplicados": 2706
+  },
+  {
+    "archivo": "5 Presentaciones.csv",
+    "registros_entrada": 14748,
+    "registros_salida": 14748,
+    "registros_eliminados": 0,
+    "cambios_aplicados": 127791
+  },
+  {
+    "archivo": "6 Precios.csv",
+    "registros_entrada": 14747,
+    "registros_salida": 14747,
+    "registros_eliminados": 0,
+    "cambios_aplicados": 0
+  },
+  {
+    "archivo": "7 AccionesTerapeuticasProductos.csv",
+    "registros_entrada": 11999,
+    "registros_salida": 11999,
+    "registros_eliminados": 0,
+    "cambios_aplicados": 35997
+  }
+]

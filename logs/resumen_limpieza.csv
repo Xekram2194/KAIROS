@@ -1,0 +1,8 @@
+﻿archivo,registros_entrada,registros_salida,registros_eliminados,cambios_aplicados
+1 AccionesTerapeuticas.csv,1819,1819,0,0
+2 Productos.csv,9656,9656,0,102869
+3 Laboratorios.csv,380,380,0,2441
+4 Lineas.csv,152,152,0,2706
+5 Presentaciones.csv,14748,14748,0,127791
+6 Precios.csv,14747,14747,0,0
+7 AccionesTerapeuticasProductos.csv,11999,11999,0,35997

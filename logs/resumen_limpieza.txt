@@ -1,0 +1,44 @@
+RESUMEN DE LIMPIEZA KAIROS
+========================================
+
+Archivo: 1 AccionesTerapeuticas.csv
+  Registros de entrada : 1819
+  Registros de salida  : 1819
+  Registros eliminados : 0
+  Cambios aplicados    : 0
+
+Archivo: 2 Productos.csv
+  Registros de entrada : 9656
+  Registros de salida  : 9656
+  Registros eliminados : 0
+  Cambios aplicados    : 102869
+
+Archivo: 3 Laboratorios.csv
+  Registros de entrada : 380
+  Registros de salida  : 380
+  Registros eliminados : 0
+  Cambios aplicados    : 2441
+
+Archivo: 4 Lineas.csv
+  Registros de entrada : 152
+  Registros de salida  : 152
+  Registros eliminados : 0
+  Cambios aplicados    : 2706
+
+Archivo: 5 Presentaciones.csv
+  Registros de entrada : 14748
+  Registros de salida  : 14748
+  Registros eliminados : 0
+  Cambios aplicados    : 127791
+
+Archivo: 6 Precios.csv
+  Registros de entrada : 14747
+  Registros de salida  : 14747
+  Registros eliminados : 0
+  Cambios aplicados    : 0
+
+Archivo: 7 AccionesTerapeuticasProductos.csv
+  Registros de entrada : 11999
+  Registros de salida  : 11999
+  Registros eliminados : 0
+  Cambios aplicados    : 35997

@@ -1,0 +1,65 @@
+[
+  {
+    "archivo_csv": "1 AccionesTerapeuticas.csv",
+    "archivo_sql": "1_acciones_terap.sql",
+    "tabla_destino": "sch_clinica.tbl_kairo_accion_terapeutica",
+    "registros": 1819,
+    "bloques": 2,
+    "campos_null": 0,
+    "codificacion_lectura": "utf-8-sig"
+  },
+  {
+    "archivo_csv": "2 Productos.csv",
+    "archivo_sql": "2_productos.sql",
+    "tabla_destino": "sch_clinica.tbl_kairo_producto",
+    "registros": 9656,
+    "bloques": 10,
+    "campos_null": 46598,
+    "codificacion_lectura": "utf-8-sig"
+  },
+  {
+    "archivo_csv": "3 Laboratorios.csv",
+    "archivo_sql": "3_laboratorios.sql",
+    "tabla_destino": "sch_clinica.tbl_kairo_laboratorio",
+    "registros": 380,
+    "bloques": 1,
+    "campos_null": 2250,
+    "codificacion_lectura": "utf-8-sig"
+  },
+  {
+    "archivo_csv": "4 Lineas.csv",
+    "archivo_sql": "4_lineas.sql",
+    "tabla_destino": "sch_clinica.tbl_kairo_lab_linea",
+    "registros": 152,
+    "bloques": 1,
+    "campos_null": 1264,
+    "codificacion_lectura": "utf-8-sig"
+  },
+  {
+    "archivo_csv": "5 Presentaciones.csv",
+    "archivo_sql": "5_presentaciones.sql",
+    "tabla_destino": "sch_clinica.tbl_kairo_pro_presentacion",
+    "registros": 14748,
+    "bloques": 15,
+    "campos_null": 73740,
+    "codificacion_lectura": "utf-8-sig"
+  },
+  {
+    "archivo_csv": "6 Precios.csv",
+    "archivo_sql": "6_precios.sql",
+    "tabla_destino": "sch_clinica.tbl_kairo_precio",
+    "registros": 14747,
+    "bloques": 15,
+    "campos_null": 0,
+    "codificacion_lectura": "utf-8-sig"
+  },
+  {
+    "archivo_csv": "7 AccionesTerapeuticasProductos.csv",
+    "archivo_sql": "7_acciones_tera_prod.sql",
+    "tabla_destino": "sch_clinica.tbl_kairo_accter_pro",
+    "registros": 11999,
+    "bloques": 12,
+    "campos_null": 35996,
+    "codificacion_lectura": "utf-8-sig"
+  }
+]

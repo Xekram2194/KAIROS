@@ -1,0 +1,8 @@
+{
+  "user": "sysadmin",
+  "ip": "172.16.16.102",
+  "block_size": 1000,
+  "archive_previous_runs": true,
+  "clean_output_before_run": true,
+  "open_result_folders": false
+}
